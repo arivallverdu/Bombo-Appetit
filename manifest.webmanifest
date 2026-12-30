@@ -1,0 +1,20 @@
+{
+ "name": "Guía de nutrición para el embarazo",
+ "short_name": "Embarazo",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f7f8fb",
+ "theme_color": "#f7f8fb",
+ "icons": [
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "apple-touch-icon.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}
