@@ -61,6 +61,8 @@ svg.i{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke
 .li strong{display:block;font-size:16px;font-weight:600;line-height:1.25}
 .li small{display:block;font-size:14px;color:var(--mut);line-height:1.3;margin-top:1px}
 .li small.vd{display:flex;align-items:center;gap:6px;color:var(--vt);font-weight:600}
+.li small .hn{color:var(--mut);font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vl.sm{font-size:19px;gap:8px}.vl.sm b{width:26px;height:26px}.vl.sm b svg.i{width:15px;height:15px}
 .li>svg.i,.chev{width:16px;height:16px;color:rgba(60,60,67,.35)}
 .li.cmp{padding:8px 0;gap:10px}.li.cmp img{width:36px;height:36px}.li.cmp strong{font-size:15px}.li.cmp small{font-size:13px}
 .li.t2{grid-template-columns:1fr auto auto}
@@ -212,27 +214,27 @@ details .src{padding:8px 0 14px}
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
-<symbol id="cam" viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.6"/></symbol>
-<symbol id="xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></symbol>
-<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-<symbol id="grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
-<symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol>
-<symbol id="back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
-<symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
-<symbol id="share" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
-<symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></symbol>
-<symbol id="cond" viewBox="0 0 24 24"><path d="M4 7h9M4 12h9M4 17h5M14 16.5l2.5 2.5L21 14"/></symbol>
-<symbol id="no" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></symbol>
-<symbol id="q" viewBox="0 0 24 24"><path d="M9.2 9a3 3 0 0 1 5.8 1c0 2-3 2.4-3 4.4M12 18h.01"/></symbol>
-<symbol id="fork" viewBox="0 0 24 24"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/></symbol>
-<symbol id="swap" viewBox="0 0 24 24"><path d="M7 7h12l-3-3M17 17H5l3 3"/></symbol>
-<symbol id="scale" viewBox="0 0 24 24"><path d="M12 4v16M6 8h12M6 8l-3 6a3 3 0 0 0 6 0zM18 8l-3 6a3 3 0 0 0 6 0z"/></symbol>
-<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
-<symbol id="redo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8.6M20 4v4.6h-4.6"/></symbol>
-<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path d="M5 4h9a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M5 16a4 4 0 0 1 4-4h9"/></symbol>
-<symbol id="tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+<symbol id="i-xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17 19 7"/></symbol>
+<symbol id="i-cond" viewBox="0 0 24 24"><path d="M4 7h9M4 12h9M4 17h5M14 16.5l2.5 2.5L21 14"/></symbol>
+<symbol id="i-no" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></symbol>
+<symbol id="i-q" viewBox="0 0 24 24"><path d="M9.2 9a3 3 0 0 1 5.8 1c0 2-3 2.4-3 4.4M12 18h.01"/></symbol>
+<symbol id="i-fork" viewBox="0 0 24 24"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 7h12l-3-3M17 17H5l3 3"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M6 8h12M6 8l-3 6a3 3 0 0 0 6 0zM18 8l-3 6a3 3 0 0 0 6 0z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-redo" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7L20 8.6M20 4v4.6h-4.6"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h9a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M5 16a4 4 0 0 1 4-4h9"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
 </svg>
 <main id="view"></main>
 <div class="tbw"><nav class="tb gl" id="tabs" aria-label="Secciones"></nav></div>
@@ -245,7 +247,7 @@ details .src{padding:8px 0 14px}
 const F=DATA.fichas, GR=DATA.grupos, GU=Object.fromEntries(DATA.guias.map(g=>[g.id,g]));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const I=(n,c='i')=>`<svg class="${c}" aria-hidden="true"><use href="#${n}"/></svg>`;
+const I=(n,c='i')=>`<svg class="${c}" aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const im=(n,c='')=>IMG[n]?`<img src="${IMG[n]}" alt=""${c?` class="${c}"`:''}>`:'';
 const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
 const low=s=>s?s.charAt(0).toLowerCase()+s.slice(1):s;
@@ -265,22 +267,27 @@ const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerC
 const sing=w=>w.length>3?w.replace(/(es|s)$/,''):w;
 const key=s=>norm(s).split(' ').map(sing).join(' ');
 const IDX=[];
-for(const [id,f] of Object.entries(F)){IDX.push({id,t:key(f.n),m:1});(f.s||[]).forEach(s=>IDX.push({id,t:key(s),m:0}))}
+for(const [id,f] of Object.entries(F)){IDX.push({id,t:key(f.n),m:1});(f.s||[]).forEach(s=>IDX.push({id,t:key(s),m:0,o:s}))}
 // Platos que se escriben de forma genérica en un menú
 [['ensalada','ensalada-casera'],['ensalada mixta','ensalada-casera'],['tostada','pan-tostado']].forEach(([w,id])=>{if(F[id])IDX.push({id,t:key(w),m:0})});
 const GENW=Object.fromEntries(Object.entries({fruta:'fruta','pieza de fruta':'fruta','fruta de temporada':'fruta',verdura:'verduras',pescado:'pescado',carne:'carne',legumbre:'legumbres',legumbres:'legumbres',queso:'lacteos',embutido:'embutidos',dulce:'dulces',dulces:'dulces',postre:'dulces'}).map(([k,v])=>[key(k),v]));
+// Palabras que no son alimentos: «¿puedo comer macarrones?» busca «macarrones»
+const STOP=new Set('pued puedo puede pueden podria comer come como tomar toma tomo beber bebo bebe probar embarazada embarazo estando durante el la lo los las un una uno de del al a en y e o u que si se me mi es esta bueno buena malo mala sano sana para por algo poco hoy con'.split(' '));
+const content=q=>key(q).split(' ').filter(w=>w&&!STOP.has(w));
 function search(q){
  const k=key(q);if(!k)return [];
- const toks=k.split(' '),best={};
+ const ct=content(q),kc=ct.join(' '),forms=kc&&kc!==k?[k,kc]:[k],best={};
  for(const e of IDX){
-  let sc=0;const t=e.t;
-  if(t===k)sc=100;else if(t.startsWith(k))sc=85;else if((' '+t).includes(' '+k))sc=70;
-  else if(toks.every(w=>(' '+t).includes(' '+w)))sc=55;else if(k.length>3&&t.includes(k))sc=40;
+  const t=e.t,pt=' '+t;let sc=0;
+  for(const x of forms){let s=0;if(x.length<=2){if(t===x)s=100;else if((pt+' ').includes(' '+x+' '))s=70}else if(t===x)s=100;else if(t.startsWith(x))s=85;else if(pt.includes(' '+x))s=70;else if(x.length>3&&t.includes(x))s=40;if(s>sc)sc=s}
+  if(!sc&&ct.length){const n=ct.filter(w=>w.length<=2?(pt+' ').includes(' '+w+' '):pt.includes(' '+w)).length;if(n)sc=30+25*n/ct.length+(n===ct.length?15:0)}
   if(!sc)continue;sc+=e.m*5-t.length*.05;
-  if(!best[e.id]||best[e.id]<sc)best[e.id]=sc;
+  const b=best[e.id];if(!b||b.sc<sc)best[e.id]={sc,hint:e.m?'':e.o};
  }
- return Object.entries(best).sort((a,b)=>b[1]-a[1]).slice(0,40).map(x=>x[0]);
+ return Object.entries(best).sort((a,b)=>b[1].sc-a[1].sc).slice(0,40).map(([id,b])=>({id,hint:b.hint}));
 }
+// Palabras de la búsqueda que no aparecen en ningún alimento
+const missing=q=>q.split(/\s+/).filter(w=>{const c=content(w)[0];return c&&c.length>=3&&!IDX.some(e=>(' '+e.t).includes(' '+c))});
 const lev=(a,b)=>{const m=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=m[0];m[0]=i;for(let j=1;j<=b.length;j++){const t=m[j];m[j]=Math.min(m[j]+1,m[j-1]+1,p+(a[i-1]==b[j-1]?0:1));p=t}}return m[b.length]};
 function similar(q){
  const ws=key(q).split(' ').filter(w=>w.length>=4);if(!ws.length)return [];
@@ -301,7 +308,7 @@ const worst=ids=>ids.slice().sort((a,b)=>RANK[F[b].v]-RANK[F[a].v])[0];
 
 // Textos cortos a partir de la ficha
 const shortWhy=f=>{const t=f.t||'';const r=t.replace(/^(mejor no|no)\s*[,:;]?\s*/i,'');if(/^no\s*[:;]/i.test(t)&&r)return cap(r);if(!r)return firstSentence(f.m);if(/^(tampoco|salvo|ni|excepto)\b/i.test(r))return t;return cap(r)};
-const firstSentence=s=>s?s.split(/(?<=\.)\s/)[0]:'';
+const firstSentence=s=>{if(!s)return '';const m=s.match(/^.*?\.(\s|$)/);return m?m[0].trim():s};
 const siLine=f=>{if(!/^s[ií](?![a-záéíóúñ])/i.test(f.t))return f.t;const r=f.t.replace(/^s[ií]\s*[,;:]?\s*(y\s+)?/i,'');return r&&!/aport/i.test(r)?cap(r):''};
 const howTitle=f=>f.pl==='bebida'||f.g==='bebidas'?'Cómo tomarlo':'Cómo prepararlo';
 const RISK={listeria:'Listeria',toxoplasma:'Toxoplasma',salmonella:'Salmonella',ecoli:'E. coli',anisakis:'Anisakis',parasitos:'Parásitos',mercurio:'Mercurio',staphylococcus:'Estafilococo',alcohol:'Alcohol',cafeina:'Cafeína',azucares:'Azúcares',grasas_saturadas:'Grasas saturadas',grasas_trans:'Grasas trans',sal:'Sal'};
@@ -329,7 +336,7 @@ const SEASON={
  verano:['En verano se pregunta mucho',[['Gazpacho','gazpacho'],['Sangría','sangria'],['Melón','melon'],['Horchata','horchata'],['Helado','?helado'],['Sandía','sandia']]],
  resto:['Dudas frecuentes',[['Café','cafe'],['Jamón serrano','jamon-serrano'],['Brie','brie'],['Sushi','sushi'],['Queso fresco','queso-fresco-burgos'],['Paté','pate']]]
 };
-const resRow=id=>{const f=F[id];return `<a class="li v${f.v}" href="#/f/${id}">${im(f.img)}<div><strong>${esc(f.n)}</strong><small class="vd"><i class="dot"></i>${L(f.v,1)}</small></div>${I('chev')}</a>`};
+const resRow=(id,hint)=>{const f=F[id];const h=typeof hint==='string'&&hint&&key(hint)!==key(f.n)?`<span class="hn">· ${esc(low(hint))}</span>`:'';return `<a class="li v${f.v}" href="#/f/${id}">${im(f.img)}<div><strong>${esc(f.n)}</strong><small class="vd"><i class="dot"></i>${L(f.v,1)}${h}</small></div>${I('chev')}</a>`};
 function viewBuscar(){
  const today=new Date();
  const d=cap(today.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'}));
@@ -340,9 +347,15 @@ function viewBuscar(){
 function renderResults(){
  const box=$('#res');if(!box)return;const q=st.q.trim();
  if(!q){const [h,cs]=SEASON[season()];const r=recent().slice(0,3);
-  box.innerHTML=`<p class="hd">${h}</p><div class="chips">${cs.map(([t,i])=>{if(i[0]==='?')return `<a class="ch gl vg" href="#/" data-q="${esc(i.slice(1))}"><i class="dot"></i>${esc(t)}</a>`;const f=F[i];return f?`<a class="ch gl v${f.v}" href="#/f/${i}"><i class="dot"></i>${esc(t)}</a>`:''}).join('')}</div>`+(r.length?`<p class="hd">Últimas búsquedas</p><div class="grp gl">${r.map(resRow).join('')}</div>`:'');return}
- const ids=search(q);
- if(ids.length){box.innerHTML=`<div class="grp gl">${ids.map(resRow).join('')}</div>`;return}
+  box.innerHTML=`<p class="hd">${h}</p><div class="chips">${cs.map(([t,i])=>{if(i[0]==='?')return `<a class="ch gl vg" href="#/" data-q="${esc(i.slice(1))}"><i class="dot"></i>${esc(t)}</a>`;const f=F[i];return f?`<a class="ch gl v${f.v}" href="#/f/${i}"><i class="dot"></i>${esc(t)}</a>`:''}).join('')}</div>`+(r.length?`<p class="hd">Últimas búsquedas</p><div class="grp gl">${r.map(id=>resRow(id)).join('')}</div>`:'');return}
+ let res=search(q);
+ if(res.length){
+  // Un plato con varios alimentos: manda el más restrictivo
+  let top='';const hits=content(q).length>=2?findIn(q):[];
+  if(hits.length>=2){const w=worst(hits),f=F[w];top=`<a class="cardx gl v${f.v}" href="#/f/${w}" style="gap:6px"><strong style="font-size:17px">${esc(cap(q.trim().replace(/^[¿¡]+|[?!.]+$/g,'')))}</strong>${vline(f.v).replace('class="vl','class="vl sm')}${f.v==='s'?'':`<span class="mt">Por: ${esc(low(f.n))}</span>`}</a>`;
+   res=[...hits.map(id=>res.find(r=>r.id===id)||{id,hint:''}),...res.filter(r=>!hits.includes(r.id))]}
+  const miss=missing(q);
+  box.innerHTML=top+`<div class="grp gl">${res.map(r=>resRow(r.id,r.hint)).join('')}</div>`+(miss.length?`<p class="note">Todavía no tenemos «${esc(miss.join(' '))}». Consúltalo con tu ginecóloga o en fuentes oficiales.</p>`:'');return}
  const sim=similar(q);
  box.innerHTML=`<div class="cardx gl empty"><p style="font-size:20px;font-weight:700;letter-spacing:-.02em">Todavía no tenemos «${esc(q)}»</p><p class="mt">Mientras lo añadimos, consúltalo con tu ginecóloga o en fuentes oficiales.</p></div>`+(sim.length?`<p class="hd">Quizá buscabas</p><div class="grp gl">${sim.map(resRow).join('')}</div>`:'');
 }
@@ -480,6 +493,7 @@ function bindMenu(){
  document.querySelectorAll('[data-alg]').forEach(b=>b.onclick=()=>{const a=b.dataset.alg;st.alg=st.alg.includes(a)?st.alg.filter(x=>x!==a):[...st.alg,a];saveAlg();render()});
  $('#otra').onclick=()=>{st.seed++;render()};
  $('#addalg').onclick=openAlg;
+ const on=document.querySelector('[data-meal].on'),row=on&&on.parentElement;if(row)row.scrollLeft=on.offsetLeft-(row.clientWidth-on.offsetWidth)/2;
 }
 function openAlg(){
  const tmp=new Set(st.alg);
@@ -537,7 +551,7 @@ function viewAdaptaR(){
  ${warns.map(w=>`<div class="cardx gl"><div class="row" style="--c:var(--blue)"><b>${I('scale')}</b><div><h5>${esc(w[0])}</h5><p>${esc(w[1])}</p></div></div></div>`).join('')}
  <button class="btn pr" id="copy">${I('copy')}Copiar menú</button></div>`;
 }
-function bindAdaptaR(){const b=$('#copy');if(!b)return;b.onclick=async()=>{const meals=analyseMenu();const txt=meals.map(m=>m.n+': '+m.d.map(d=>{if(!d.id)return d.txt;const f=F[d.id];if(f.v==='n'&&f.alt)return low(f.alt[0]).replace(/\.$/,'')+` (en lugar de ${d.txt})`;if(f.v==='c'&&f.c)return d.txt+` (${low(f.c[0]).replace(/\.$/,'')})`;return d.txt}).join(', ')+'.').join('\n');try{await navigator.clipboard.writeText(txt);toast('Menú copiado')}catch(e){prompt('Copia tu menú:',txt)}}}
+function bindAdaptaR(){const b=$('#copy');if(!b)return;b.onclick=async()=>{const meals=analyseMenu();const txt=meals.map(m=>m.n+': '+m.d.map(d=>{if(!d.id)return d.txt;const f=F[d.id];if(f.v==='n'&&f.alt)return low(f.alt[0]).replace(/\.$/,'')+` (en lugar de ${d.txt})`;if(f.v==='c'&&f.c)return d.txt+` (${low(f.c[0]).replace(/\.$/,'')})`;return d.txt}).join(', ')+'.').join('\n');try{await navigator.clipboard.writeText(txt);toast('Menú copiado')}catch(e){toast('No he podido copiarlo')}}}
 
 // ---------- Consejos ----------
 const GIMG={'plato-saludable':'green_salad','higiene-cocina-segura':'droplet',infecciones:'sushi',nutrientes:'leafy_green',molestias:'bowl_with_spoon',ocasiones:'christmas_tree','estilo-de-vida':'hot_beverage',vegetariana:'seedling'};
