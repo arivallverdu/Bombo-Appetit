@@ -1,5 +1,5 @@
 // Bombo Appétit: guarda la app en el teléfono para usarla sin conexión.
-const V = 'ba-4b2672e9b6';
+const V = 'ba-008803956e';
 const CORE = ['./', './index.html', './manifest.webmanifest', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   // Si falta algún archivo en el servidor, se guarda el resto igualmente
